@@ -1,10 +1,16 @@
 import trees_first
 import recolect_trees
+import move_targets
 
-time = 100
+time = 1
+
+
 
 for i in range(time):
-	trees_first.main()
-	recolect_trees.main()
-	recolect_trees.move_origin()
+	coords_trees = trees_first.main()
+	move_targets.main(coords_trees)
+	#coords_trees = recolect_trees.main()
+	
+	#recolect_trees.move_origin()
+
 	
